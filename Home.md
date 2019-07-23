@@ -12,12 +12,15 @@ There are six panels in all covering details about your service plan, session, p
 The six panels are:-
 
 * **Overview** - Current state of your data usage for the service period.
-* **Service** - Details about your service plan
-* **Monitor** - Various session details including a facility to view the log file
-* **History** - View historical data usage
-* **Preferences** - Application preferences for charts, refresh times and password storage
-* **About** - General application details and new version availability
+* **Service** - Details about your service plan.
+* **Monitor** - Various session details including a facility to view the log file.
+* **History** - View historical data usage.
+* **Preferences** - Application preferences for charts, refresh times and password storage.
+* **About** - General application details and new version availability.
 
+# Passwords
+
+The first time Inodeum is run you will be prompted for your login details. You can elect to save these details. Logins and passwords are stored securely using the Gnome keyring.
 
 **Screenshots**
 
