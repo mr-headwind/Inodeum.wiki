@@ -1,0 +1,24 @@
+Welcome to the Inodeum wiki!
+
+**Description**
+
+Inodeum (Internode Usage Monitor) is an application designed to view ISP usage data plus more for Internode Linux users.
+Inodeum is free software licensed under the terms of the GNU General Public License. It is intended for use with Linux only, but could be used in other environments with modifications.
+
+**What Does It Do...**
+
+As you might expect the main view relates your basic data usage state, showing your data quota, when the next rollover period is and the usage to date. There is also a chart representation. The information gets refreshed according to what preference is set.
+There are six panels in all covering details about your service plan, session, preferences and some application information. 
+The six panels are:-
+
+* **Overview** - Current state of your data usage for the service period.
+* **Service** - Details about your service plan
+* **Monitor** - Various session details including a facility to view the log file
+* **History** - View historical data usage
+* **Preferences** - Application preferences for charts, refresh times and password storage
+* **About** - General application details and new version availability
+
+
+**Screenshots**
+
+
