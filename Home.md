@@ -18,7 +18,7 @@ The six panels are:-
 * **Preferences** - Application preferences for charts, refresh times and password storage.
 * **About** - General application details and new version availability.
 
-# Passwords
+**Passwords**
 
 The first time Inodeum is run you will be prompted for your login details. You can elect to save these details. Logins and passwords are stored securely using the Gnome keyring.
 
