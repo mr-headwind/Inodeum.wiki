@@ -3,7 +3,7 @@ Welcome to the Inodeum wiki!
 **Description**
 
 Inodeum (Internode Usage Monitor) is an application designed to view ISP usage data plus more for Internode Linux users.
-Inodeum is free software licensed under the terms of the GNU General Public License. It is intended for use with Linux only, but could possibly be used in other environments with modifications.
+Inodeum is free software licensed under the terms and conditions of the GNU General Public License. It is intended for use with Linux only, but could possibly be used in other environments with modifications.
 
 **What Does It Do...**
 
