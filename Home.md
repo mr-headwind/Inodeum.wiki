@@ -7,11 +7,11 @@ Inodeum is free software licensed under the terms and conditions of the GNU Gene
 
 **What Does It Do...**
 
-As you might expect the main view relates your basic data usage state, showing your data quota, when the next rollover period is and the usage to date. There is also a chart representation. The information gets refreshed according to what preference is set.
+As you might expect the main view relates your basic data usage state, showing your data quota, when the next service period starts and the usage to date. There is also a chart representation. The information gets refreshed according to what preference is set.
 There are six panels in all covering details about your service plan, session, preferences and some application information. 
 The six panels are:-
 
-* **Overview** - Current state of your data usage for the service period.
+* **Overview** - Current overall state of your data usage for the service period.
 * **Service** - Details about your service plan.
 * **Monitor** - Various session details including a facility to view the log file.
 * **History** - View historical data usage.
