@@ -7,7 +7,7 @@ Inodeum is free software licensed under the terms and conditions of the GNU Gene
 
 **What Does It Do...**
 
-As you might expect the main view relates your basic data usage state, showing your data quota, when the next service period starts and the usage to date. There is also a chart representation. The information gets refreshed according to what preference is set.
+As you might expect the main view relates your basic data usage state, showing your data quota, when the next service period starts and the usage to date. There is also a chart representation. The information gets refreshed regularly according to what preference is set.
 There are six panels in all covering details about your service plan, session, preferences and some application information. 
 The six panels are:-
 
