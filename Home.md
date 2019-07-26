@@ -24,5 +24,14 @@ The first time Inodeum is run you will be prompted for your login details. You c
 
 **Screenshots**
 
+![Overview](https://github.com/mr-headwind/Inodeum/blob/master/IMAGES/overview.png)
 
+![About](https://github.com/mr-headwind/Inodeum/blob/master/IMAGES/about.png)
 
+![Service](https://github.com/mr-headwind/Inodeum/blob/master/IMAGES/service.png)
+
+![Monitor](https://github.com/mr-headwind/Inodeum/blob/master/IMAGES/monitor.png)
+
+![History](https://github.com/mr-headwind/Inodeum/blob/master/IMAGES/history.png)
+
+![Preference](https://github.com/mr-headwind/Inodeum/blob/master/IMAGES/preference.png)
