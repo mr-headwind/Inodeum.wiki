@@ -23,5 +23,5 @@ The six panels are:-
 The first time Inodeum is run you will be prompted for your login details. You can elect to securely store these and avoid this step in future. All logins and passwords are stored securely using the Gnome keyring (the same as is used for your Linux user login).
 
 **Screenshots**
-
+![Overview](IMAGES/overview.png)
 
